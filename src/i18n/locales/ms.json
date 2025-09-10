@@ -1,0 +1,193 @@
+{
+  "common": {
+    "welcome": "Selamat Datang",
+    "loading": "Memuat...",
+    "error": "Ralat",
+    "success": "Berjaya",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "delete": "Padam",
+    "edit": "Sunting",
+    "view": "Lihat",
+    "search": "Cari",
+    "filter": "Tapis",
+    "sort": "Susun",
+    "clear": "Kosongkan",
+    "submit": "Hantar",
+    "close": "Tutup",
+    "next": "Seterusnya",
+    "previous": "Sebelumnya",
+    "yes": "Ya",
+    "no": "Tidak",
+    "price": "Harga",
+    "condition": "Keadaan",
+    "quantity": "Kuantiti",
+    "language": "Bahasa"
+  },
+  "navigation": {
+    "dashboard": "Papan Pemuka",
+    "marketplace": "Pasaran",
+    "listings": "Senarai Saya",
+    "offers": "Tawaran",
+    "wishlist": "Senarai Hajat",
+    "transactions": "Transaksi",
+    "reviews": "Ulasan",
+    "profile": "Profil",
+    "admin": "Panel Admin",
+    "logout": "Log Keluar",
+    "login": "Log Masuk",
+    "register": "Daftar"
+  },
+  "dashboard": {
+    "title": "Papan Pemuka",
+    "welcome": "Selamat kembali, {{name}}!",
+    "description": "Inilah yang berlaku dengan aktiviti dagangan TCG anda hari ini.",
+    "stats": {
+      "activeListings": "Senarai Aktif",
+      "pendingOffers": "Tawaran Menunggu",
+      "notifications": "Pemberitahuan",
+      "platformUsers": "Pengguna Platform"
+    },
+    "recentOffers": "Tawaran Terkini",
+    "recentNotifications": "Pemberitahuan Terkini",
+    "quickActions": "Tindakan Pantas",
+    "browseMall": "Semak Pasaran",
+    "browseDescription": "Cari kad untuk dibeli",
+    "createListing": "Cipta Senarai",
+    "createDescription": "Jual kad anda",
+    "manageWishlist": "Urus Senarai Hajat",
+    "wishlistDescription": "Jejak kad yang diingini",
+    "noOffers": "Tiada tawaran terkini",
+    "noNotifications": "Tiada pemberitahuan terkini"
+  },
+  "marketplace": {
+    "title": "Pasaran",
+    "description": "Temui dan beli kad TCG daripada pengumpul lain",
+    "searchPlaceholder": "Cari mengikut nama kad, ID, atau penerangan...",
+    "filters": {
+      "minPrice": "Harga Minimum",
+      "maxPrice": "Harga Maksimum",
+      "condition": "Keadaan",
+      "allConditions": "Semua Keadaan",
+      "sortBy": "Susun Mengikut",
+      "order": "Urutan",
+      "ascending": "Menaik",
+      "descending": "Menurun",
+      "newest": "Terbaru",
+      "price": "Harga",
+      "name": "Nama"
+    },
+    "listings": "Senarai",
+    "found": "dijumpai",
+    "clearAll": "Kosongkan Semua",
+    "viewDetails": "Lihat Butiran",
+    "makeOffer": "Buat Tawaran",
+    "buyNow": "Beli Sekarang",
+    "addToWishlist": "Tambah ke Senarai Hajat",
+    "condition": {
+      "nearMint": "Hampir Mint",
+      "lightlyPlayed": "Sedikit Dimainkan",
+      "moderatelyPlayed": "Sederhana Dimainkan",
+      "heavilyPlayed": "Banyak Dimainkan"
+    },
+    "noListings": "Tiada senarai dijumpai",
+    "noListingsDescription": "Cuba laraskan kriteria carian anda atau semak semula kemudian untuk senarai baharu.",
+    "page": "Halaman",
+    "of": "daripada"
+  },
+  "offers": {
+    "title": "Tawaran",
+    "makeOffer": "Buat Tawaran",
+    "offerPrice": "Harga Tawaran",
+    "message": "Mesej",
+    "optional": "pilihan",
+    "submit": "Hantar Tawaran",
+    "status": {
+      "pending": "Menunggu",
+      "accepted": "Diterima",
+      "rejected": "Ditolak",
+      "withdrawn": "Ditarik Balik",
+      "paid": "Dibayar",
+      "refunded": "Dikembalikan"
+    }
+  },
+  "listings": {
+    "title": "Senarai Saya",
+    "create": "Cipta Senarai",
+    "edit": "Sunting Senarai",
+    "active": "Aktif",
+    "sold": "Terjual",
+    "inactive": "Tidak Aktif"
+  },
+  "wishlist": {
+    "title": "Senarai Hajat",
+    "add": "Tambah ke Senarai Hajat",
+    "remove": "Buang dari Senarai Hajat",
+    "empty": "Senarai hajat anda kosong",
+    "maxPrice": "Harga Maksimum"
+  },
+  "transactions": {
+    "title": "Sejarah Transaksi",
+    "buyer": "Pembeli",
+    "seller": "Penjual",
+    "amount": "Jumlah",
+    "status": "Status",
+    "date": "Tarikh"
+  },
+  "profile": {
+    "title": "Profil",
+    "settings": "Tetapan Profil",
+    "personalInfo": "Maklumat Peribadi",
+    "username": "Nama Pengguna",
+    "email": "E-mel",
+    "firstName": "Nama Pertama",
+    "lastName": "Nama Akhir",
+    "phone": "Telefon",
+    "address": "Alamat",
+    "city": "Bandar",
+    "country": "Negara",
+    "postalCode": "Poskod"
+  },
+  "auth": {
+    "login": "Log Masuk",
+    "register": "Daftar",
+    "username": "Nama Pengguna",
+    "email": "E-mel",
+    "password": "Kata Laluan",
+    "confirmPassword": "Sahkan Kata Laluan",
+    "forgotPassword": "Lupa Kata Laluan?",
+    "noAccount": "Tiada akaun?",
+    "hasAccount": "Sudah ada akaun?"
+  },
+  "notifications": {
+    "title": "Pemberitahuan",
+    "markAsRead": "Tanda Sudah Dibaca",
+    "markAllAsRead": "Tanda Semua Sudah Dibaca",
+    "clear": "Kosongkan",
+    "dismiss": "Tolak",
+    "types": {
+      "offerReceived": "Tawaran Diterima",
+      "offerAccepted": "Tawaran Diterima",
+      "offerRejected": "Tawaran Ditolak",
+      "wishlistAvailable": "Item Senarai Hajat Tersedia",
+      "paymentReceived": "Pembayaran Diterima",
+      "reviewPrompt": "Gesaan Ulasan"
+    }
+  },
+  "cards": {
+    "rarity": "Kejarangkaan",
+    "type": "Jenis",
+    "attribute": "Sifat",
+    "level": "Tahap",
+    "attack": "Serangan",
+    "defense": "Pertahanan",
+    "description": "Penerangan",
+    "foil": "Foil",
+    "firstEdition": "Edisi Pertama"
+  },
+  "currency": {
+    "myr": "MYR",
+    "jpy": "JPY",
+    "usd": "USD"
+  }
+}

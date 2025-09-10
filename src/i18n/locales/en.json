@@ -1,0 +1,193 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "clear": "Clear",
+    "submit": "Submit",
+    "close": "Close",
+    "next": "Next",
+    "previous": "Previous",
+    "yes": "Yes",
+    "no": "No",
+    "price": "Price",
+    "condition": "Condition",
+    "quantity": "Quantity",
+    "language": "Language"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "marketplace": "Marketplace",
+    "listings": "My Listings",
+    "offers": "Offers",
+    "wishlist": "Wishlist",
+    "transactions": "Transactions",
+    "reviews": "Reviews",
+    "profile": "Profile",
+    "admin": "Admin Panel",
+    "logout": "Sign Out",
+    "login": "Login",
+    "register": "Register"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back, {{name}}!",
+    "description": "Here's what's happening with your TCG trading activity today.",
+    "stats": {
+      "activeListings": "Active Listings",
+      "pendingOffers": "Pending Offers",
+      "notifications": "Notifications",
+      "platformUsers": "Platform Users"
+    },
+    "recentOffers": "Recent Offers",
+    "recentNotifications": "Recent Notifications",
+    "quickActions": "Quick Actions",
+    "browseMall": "Browse Marketplace",
+    "browseDescription": "Find cards to buy",
+    "createListing": "Create Listing",
+    "createDescription": "Sell your cards",
+    "manageWishlist": "Manage Wishlist",
+    "wishlistDescription": "Track wanted cards",
+    "noOffers": "No recent offers",
+    "noNotifications": "No recent notifications"
+  },
+  "marketplace": {
+    "title": "Marketplace",
+    "description": "Discover and buy TCG cards from other collectors",
+    "searchPlaceholder": "Search by card name, ID, or description...",
+    "filters": {
+      "minPrice": "Min Price",
+      "maxPrice": "Max Price",
+      "condition": "Condition",
+      "allConditions": "All Conditions",
+      "sortBy": "Sort By",
+      "order": "Order",
+      "ascending": "Ascending",
+      "descending": "Descending",
+      "newest": "Newest",
+      "price": "Price",
+      "name": "Name"
+    },
+    "listings": "Listings",
+    "found": "found",
+    "clearAll": "Clear All",
+    "viewDetails": "View Details",
+    "makeOffer": "Make Offer",
+    "buyNow": "Buy Now",
+    "addToWishlist": "Add to Wishlist",
+    "condition": {
+      "nearMint": "Near Mint",
+      "lightlyPlayed": "Lightly Played",
+      "moderatelyPlayed": "Moderately Played",
+      "heavilyPlayed": "Heavily Played"
+    },
+    "noListings": "No listings found",
+    "noListingsDescription": "Try adjusting your search criteria or check back later for new listings.",
+    "page": "Page",
+    "of": "of"
+  },
+  "offers": {
+    "title": "Offers",
+    "makeOffer": "Make Offer",
+    "offerPrice": "Offer Price",
+    "message": "Message",
+    "optional": "optional",
+    "submit": "Submit Offer",
+    "status": {
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "rejected": "Rejected",
+      "withdrawn": "Withdrawn",
+      "paid": "Paid",
+      "refunded": "Refunded"
+    }
+  },
+  "listings": {
+    "title": "My Listings",
+    "create": "Create Listing",
+    "edit": "Edit Listing",
+    "active": "Active",
+    "sold": "Sold",
+    "inactive": "Inactive"
+  },
+  "wishlist": {
+    "title": "Wishlist",
+    "add": "Add to Wishlist",
+    "remove": "Remove from Wishlist",
+    "empty": "Your wishlist is empty",
+    "maxPrice": "Max Price"
+  },
+  "transactions": {
+    "title": "Transaction History",
+    "buyer": "Buyer",
+    "seller": "Seller",
+    "amount": "Amount",
+    "status": "Status",
+    "date": "Date"
+  },
+  "profile": {
+    "title": "Profile",
+    "settings": "Profile Settings",
+    "personalInfo": "Personal Information",
+    "username": "Username",
+    "email": "Email",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone",
+    "address": "Address",
+    "city": "City",
+    "country": "Country",
+    "postalCode": "Postal Code"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAsRead": "Mark as Read",
+    "markAllAsRead": "Mark All as Read",
+    "clear": "Clear",
+    "dismiss": "Dismiss",
+    "types": {
+      "offerReceived": "Offer Received",
+      "offerAccepted": "Offer Accepted",
+      "offerRejected": "Offer Rejected",
+      "wishlistAvailable": "Wishlist Item Available",
+      "paymentReceived": "Payment Received",
+      "reviewPrompt": "Review Prompt"
+    }
+  },
+  "cards": {
+    "rarity": "Rarity",
+    "type": "Type",
+    "attribute": "Attribute",
+    "level": "Level",
+    "attack": "Attack",
+    "defense": "Defense",
+    "description": "Description",
+    "foil": "Foil",
+    "firstEdition": "First Edition"
+  },
+  "currency": {
+    "myr": "MYR",
+    "jpy": "JPY",
+    "usd": "USD"
+  }
+}
